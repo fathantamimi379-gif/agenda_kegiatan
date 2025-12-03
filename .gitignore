@@ -1,0 +1,8 @@
+# Abaikan file .DS_Store (MacOS)
+.DS_Store
+
+# Abaikan file hash generator (Tidak perlu di-commit)
+hash_generator.php
+
+# Abaikan konfigurasi dengan Service Key (WAJIB AMAN)
+supabase_config.php

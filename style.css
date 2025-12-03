@@ -1,0 +1,246 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Latar belakang abu-abu muda */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* --- JUDUL --- */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+h2 {
+    text-align: center;
+    color: #555;
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.header-line {
+    border: 0;
+    height: 3px;
+    background-image: linear-gradient(to right, #007bff, #0056b3); /* Garis gradien biru */
+    margin: 20px auto 30px auto;
+    width: 100px;
+}
+
+/* --- KONTROL HEADER (Login, Tambah Agenda) --- */
+.header-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px 0;
+}
+
+.welcome-msg {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.welcome-msg a {
+    color: #dc3545; /* Merah untuk Logout */
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.welcome-msg a:hover {
+    text-decoration: underline;
+}
+
+.btn-tambah {
+    background-color: #28a745; /* Hijau untuk Tambah */
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-tambah:hover {
+    background-color: #218838;
+}
+
+.btn-login {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-login:hover {
+    text-decoration: underline;
+}
+
+/* --- TABEL --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden; /* Penting agar sudut melengkung terlihat */
+}
+
+/* Header Tabel */
+thead th {
+    background-color: #007bff; /* Biru Primer */
+    color: white;
+    padding: 12px 15px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+/* Baris Data */
+tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Selang-seling warna */
+}
+
+tbody tr:hover {
+    background-color: #e9f5ff; /* Efek hover lembut */
+}
+
+td {
+    padding: 10px 15px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 0.85em;
+    color: #444;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+/* --- LINK AKSI (Edit, Hapus) --- */
+.btn-aksi {
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 600;
+    margin: 0 3px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-aksi.edit {
+    background-color: #ffc107; /* Kuning */
+    color: #333;
+}
+
+.btn-aksi.edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-aksi.delete {
+    background-color: #dc3545; /* Merah */
+    color: white;
+}
+
+.btn-aksi.delete:hover {
+    background-color: #c82333;
+}
+
+/* --- TAMPILAN FORM (tambah_agenda.php & edit_agenda.php) --- */
+form {
+    background-color: #fcfcfc;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+    width: 98%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+    margin-bottom: 10px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-top: 20px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* --- Pesan Sukses/Error --- */
+p[style*="color:green"] {
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    background-color: #d4edda;
+    color: #155724 !important;
+    border-radius: 5px;
+    text-align: center;
+}
+
+p[style*="color:red"] {
+    padding: 10px;
+    border: 1px solid #f5c6cb;
+    background-color: #f8d7da;
+    color: #721c24 !important;
+    border-radius: 5px;
+    text-align: center;
+}
